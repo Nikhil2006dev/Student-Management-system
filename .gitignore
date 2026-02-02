@@ -1,0 +1,8 @@
+
+# Ignore executables
+*.exe
+app
+app.exe
+
+# Ignore VS Code settings
+.vscode/
